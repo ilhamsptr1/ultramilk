@@ -1,10 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
-
-@font-face {
-  font-family: "ProximaNova, sans-serif";
-  src: url("/fonts/ProximaNova-Regular.otf");
-}
 
 @theme {
   --color-black: #222123;
@@ -19,7 +14,7 @@
   --color-red: #a02128;
   --color-milk: #faeade;
   --font-sans: "Antonio", sans-serif;
-  --font-paragraph: "ProximaNova, sans-serif";
+  --font-paragraph: "Plus Jakarta Sans", sans-serif;
 }
 
 html,
@@ -60,33 +55,33 @@ body::-webkit-scrollbar {
   }
 
   .hero-container {
-    @apply relative bg-milk w-screen h-dvh overflow-hidden;
+    @apply relative bg-milk w-full min-h-dvh h-dvh overflow-hidden;
 
     .hero-content {
-      @apply relative z-10 w-full h-full flex flex-col 2xl:justify-center items-center translate-y-10 2xl:pt-0 md:pt-32 pt-24;
+      @apply relative z-10 w-full h-full max-w-5xl mx-auto flex flex-col justify-between items-center px-5 pt-20 pb-8 md:pt-24 md:pb-10;
 
       .hero-title {
-        @apply text-dark-brown 2xl:text-[8.5rem] md:text-[6.5rem] text-[3.3rem] font-bold uppercase leading-[9vw] tracking-[-.35vw] 2xl:mb-0 mb-5;
+        @apply text-milk 2xl:text-[7.5rem] md:text-[5.5rem] text-[2.85rem] font-bold uppercase leading-[0.95] tracking-[-0.03em] text-center drop-shadow-[0_6px_24px_rgba(0,0,0,0.65)];
       }
 
       .hero-text-scroll {
-        @apply rotate-[-3deg] mb-8 border-[.5vw] border-milk;
+        @apply rotate-[-2deg] border-[3px] md:border-[5px] border-milk/90 shadow-2xl;
 
         .hero-subtitle {
           @apply bg-mid-brown;
         }
 
         h1 {
-          @apply uppercase 2xl:text-[8.5rem] md:text-[6.5rem] text-[3.3rem] font-bold text-[#fce1cd] leading-[9vw] tracking-[-.35vw] 2xl:px-[1.2vw] px-3 2xl:pb-[1vw] pb-5 2xl:py-0 py-3;
+          @apply uppercase 2xl:text-[4.5rem] md:text-[3.25rem] text-[1.85rem] font-bold text-[#faeade] leading-none tracking-[-0.02em] px-4 md:px-7 py-2 md:py-3;
         }
       }
 
       h2 {
-        @apply font-paragraph text-dark-brown text-center md:max-w-lg max-w-sm px-5 md:text-lg leading-[115%] mt-3;
+        @apply font-paragraph text-milk text-center md:max-w-xl max-w-sm px-4 text-sm md:text-base font-medium leading-relaxed;
       }
 
       .hero-button {
-        @apply md:mt-16 mt-10 text-dark-brown bg-light-brown uppercase font-bold text-lg rounded-full md:p-5 p-3 md:px-16 px-10;
+        @apply text-[#240e04] bg-light-brown uppercase font-bold text-sm md:text-base tracking-wide rounded-full py-3 md:py-3.5 px-7 md:px-10 shadow-xl;
       }
     }
   }
@@ -177,7 +172,7 @@ body::-webkit-scrollbar {
       @apply md:absolute relative md:bottom-16 bottom-0 w-full md:px-0 px-5 z-10 pb-5 md:pb-0;
 
       .list-wrapper {
-        @apply bg-[#fdebd2] rounded-full border-[.5vw] border-[#e8ddca] mx-auto max-w-7xl md:py-8 py-5 md:px-0 px-5 flex justify-between items-center;
+        @apply bg-[#fdebd2] rounded-3xl md:rounded-full border-[4px] md:border-[.5vw] border-[#e8ddca] mx-auto max-w-7xl md:py-8 py-5 md:px-0 px-4 flex justify-between items-center;
 
         p {
           @apply text-[#865720];

@@ -1,13 +1,13 @@
 export const flavorList: IFlavorList[] = [
     {
-        name: "Chocolate Milk",
+        name: "Rasa Cokelat",
         color: "brown",
         rotation: "md:rotate-[-8deg] rotate-0",
         imgSrc: "brown-drink-new.jpg",
         isCustom: true,
     },
     {
-        name: "Strawberry Milk",
+        name: "Rasa Stroberi",
         color: "red",
         rotation: "md:rotate-[8deg] rotate-0",
         imgSrc: "red-drink-new.jpg",

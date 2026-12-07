@@ -8,7 +8,7 @@ const FooterSection = () => {
 
       <div className="min-h-[140dvh] relative flex flex-col pb-7">
         <div className="absolute top-[45%] left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 w-full overflow-hidden">
-          <h1 className="text-5xl md:text-7xl 2xl:text-[7rem] font-bold uppercase tracking-tighter text-center text-black py-5">#ULTRAMILK</h1>
+          <h1 className="text-5xl md:text-7xl 2xl:text-[7rem] font-bold uppercase tracking-tighter text-center text-[#faeade] drop-shadow-[0_6px_24px_rgba(0,0,0,0.65)] py-5">#ULTRAMILK</h1>
         </div>
 
         <video src={getAssetPath("/videos/splash1.mp4")} autoPlay playsInline muted loop className="absolute top-0 left-0 w-full h-full object-cover z-0" />

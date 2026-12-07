@@ -110,9 +110,9 @@ const TestimonialSection = () => {
   return (
     <section className="testimonials-section" ref={sectionRef}>
       <div className="absolute size-full flex flex-col items-center justify-center z-20 pointer-events-none">
-        <h1 className="text-black first-title">kumpulan</h1>
-        <h1 className="text-light-brown sec-title">hewan</h1>
-        <h1 className="text-black third-title" style={{ WebkitTextStroke: '2px rgba(0,0,0,0.3)' }}>purba</h1>
+        <h1 className="text-black first-title">Momen</h1>
+        <h1 className="text-light-brown sec-title">Segar</h1>
+        <h1 className="text-black third-title" style={{ WebkitTextStroke: '2px rgba(0,0,0,0.3)' }}>Ultra Milk</h1>
       </div>
 
       <div className="pin-box">

@@ -71,9 +71,16 @@ const FlavorSlider = () => {
     <div ref={sliderRef} className="slider-wrapper">
       <div className="flavors">
         {flavorList.map((flavor) => (
-          <div key={flavor.name} className={`relative z-30 lg:w-[50vw] w-96 lg:h-[70vh] md:w-[90vw] md:h-[50vh] h-80 flex-none ${flavor.rotation} flex justify-center items-center`}>
+          <div key={flavor.name} className={`relative z-30 lg:w-[50vw] w-[88vw] max-w-[384px] lg:max-w-none lg:h-[70vh] md:w-[85vw] md:h-[50vh] h-80 flex-none ${flavor.rotation} flex justify-center items-center`}>
             {flavor.isCustom ? (
-              <Image src={getAssetPath(`/images/${flavor.imgSrc}`)} alt="flavor" width={1000} height={1000} quality={100} unoptimized className="size-full object-cover rounded-[2vw] shadow-2xl" />
+              <div className="relative size-full rounded-[20px] md:rounded-[2vw] overflow-hidden shadow-2xl">
+                <Image src={getAssetPath(`/images/${flavor.imgSrc}`)} alt={flavor.name} width={1000} height={1000} quality={100} unoptimized className="size-full object-cover" />
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent p-5 md:p-7">
+                  <span className="font-sans text-milk text-2xl md:text-4xl font-bold uppercase tracking-tight drop-shadow">
+                    {flavor.name}
+                  </span>
+                </div>
+              </div>
             ) : (
               <>
                 <Image src={getAssetPath(`/images/${flavor.color}-bg.svg`)} alt="flavor" width={1000} height={1000} className="absolute bottom-0" />

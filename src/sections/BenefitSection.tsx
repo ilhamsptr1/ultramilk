@@ -23,7 +23,7 @@ const BenefitSection = () => {
   });
 
   return (
-    <section className="benefit-section">
+    <section id="tentang" className="benefit-section">
       <div className="container mx-auto pt-20">
         <div className="col-center">
 
